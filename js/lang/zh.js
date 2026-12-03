@@ -62,7 +62,7 @@ window.UX_LANGS.zh = {
     toastParodyOff: "正经模式已开启 🤓 —— 显示 YouTube 原标题",
     toastRemix: "标题已重新生成 🎲 再点一次换一批",
     footer_html: "<strong>UXVIDEOS</strong> 是一个恶搞网站。这里的每个视频都是真实的 UX 内容，嵌入自 YouTube，版权归原作者所有。没有设计师在拍摄中受伤——只伤了几张线框图。",
-    footerOrig: "原始创意",
+    footerOrig: "本项目灵感来自",
     footerV2: "v2 作者",
     footerV1: "查看 v1",
     footerAbout: "关于本站",

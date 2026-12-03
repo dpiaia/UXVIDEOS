@@ -68,7 +68,7 @@ window.UX_LANGS.en = {
     toastParodyOff: "Serious mode ON 🤓 — real YouTube titles",
     toastRemix: "Titles remixed 🎲 Click again for a new batch",
     footer_html: "<strong>UXVIDEOS</strong> is a parody. Every video here is real UX content, embedded from YouTube and owned by its creators. No designers were harmed — only a few wireframes.",
-    footerOrig: "Original idea",
+    footerOrig: "A project inspired by",
     footerV2: "v2 by",
     footerV1: "See v1",
     footerAbout: "About this site",

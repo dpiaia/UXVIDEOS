@@ -66,7 +66,7 @@ window.UX_LANGS.ar = {
     toastParodyOff: "الوضع الجادّ مُفعّل 🤓 — عناوين YouTube الحقيقية",
     toastRemix: "خُلطت العناوين 🎲 اضغط مجددًا لدفعة جديدة",
     footer_html: "<strong>UXVIDEOS</strong> موقع ساخر. كل فيديو هنا محتوى UX حقيقي، مُضمَّن من YouTube وملك لأصحابه. لم يتأذَّ أي مصمم — فقط بعض الـ wireframes.",
-    footerOrig: "الفكرة الأصلية",
+    footerOrig: "مشروع مستوحى من",
     footerV2: "النسخة 2 من",
     footerV1: "شاهد النسخة 1",
     footerAbout: "عن هذا الموقع",

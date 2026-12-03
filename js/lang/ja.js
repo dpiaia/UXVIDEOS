@@ -62,7 +62,7 @@ window.UX_LANGS.ja = {
     toastParodyOff: "まじめモード ON 🤓 — YouTubeの本当の題名です",
     toastRemix: "題名をシャッフルしました 🎲 もう一度押すと別パターンに",
     footer_html: "<strong>UXVIDEOS</strong> はパロディサイトです。動画はすべて本物のUXコンテンツで、YouTubeから埋め込み、権利は各制作者にあります。デザイナーは誰も傷ついていません — ワイヤーフレームが少し犠牲になっただけです。",
-    footerOrig: "元ネタ",
+    footerOrig: "インスパイア元：",
     footerV2: "v2 制作",
     footerV1: "v1 を見る",
     footerAbout: "このサイトについて",

@@ -62,7 +62,7 @@ window.UX_LANGS.it = {
     toastParodyOff: "Modalità seria ATTIVA 🤓 — titoli veri di YouTube",
     toastRemix: "Titoli rimescolati 🎲 Clicca ancora per un nuovo giro",
     footer_html: "<strong>UXVIDEOS</strong> è una parodia. Ogni video qui è vero contenuto UX, incorporato da YouTube e di proprietà dei suoi autori. Nessun designer è stato maltrattato — solo qualche wireframe.",
-    footerOrig: "Idea originale",
+    footerOrig: "Progetto ispirato a",
     footerV2: "v2 di",
     footerV1: "Vedi la v1",
     footerAbout: "Info sul sito",
