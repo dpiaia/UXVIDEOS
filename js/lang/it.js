@@ -242,3 +242,50 @@ window.UX_LANGS.it = {
     "cF7nT7rrbvo": ["Il maestro argentino spiega i metodi del design, senza bisogno di slide", "metodo"]
   });
 })(window.UX_LANGS.it);
+
+/* More UX in Portuguese + Design Systems */
+(function (L) {
+  Object.assign(L.titles, {
+    "1gBV5PmiQz4": ["10 euristiche spiegate con esempi, alla brasiliana", "euristica"],
+    "jvVRoPwG2AU": ["Le 10 euristiche di Jakob, parte 1: si fa sul serio", "euristica"],
+    "HdktfUSqVzc": ["Mappa del percorso utente: dal primo clic alla crisi di nervi", "mappa del percorso"],
+    "TPLKxzN_Tiw": ["Ma cosa fa tutto il giorno un UX researcher?", "ricercatore"],
+    "9dXiSBFZlv0": ["Parlare con gli utenti: 40 minuti di conversazione vera", "conversazione"],
+    "pMixVKUAPdw": ["Dark pattern smascherati: gli anti-pattern che fanno male agli utenti", "dark pattern"],
+    "pjwkwlKchsU": ["WCAG in 3 minuti: accessibilità in versione lampo", "rapporto di contrasto"],
+    "rVeeqciBVeI": ["Accessibilità digitale in diretta: nessuno resta fuori", "testo alternativo"],
+    "54dK-90aOT8": ["UX writing: il futuro non è la virgola", "virgola"],
+    "FGeysPI-OSM": ["Come sono diventata UX designer (storia di cambio carriera da lacrime)", "cambio di carriera"],
+    "LoZzNktFP9U": ["Qualitativa contro quantitativa: la resa dei conti della ricerca", "sondaggio"],
+    "6LJjHiMaMZE": ["Vuoi fare l'UX designer? Si comincia da qui (bootcamp non obbligatorio)", "principiante"],
+    "De8__snPgbA": ["UX research in pratica: mani in pasta, zero teoria", "intervista"],
+    "VzHemNLi-Gw": ["Mappa dell'empatia: senti quello che sente il cliente, passo dopo passo", "mappa dell'empatia"],
+    "vpETwq8FO7U": ["I termini base di UX/UI, finalmente spiegati (43 min)", "gergo"],
+    "MJTCfSFLUGE": ["Le best practice del design system che nessuno segue davvero", "libreria di componenti"],
+    "BQXTt-NZ2Bs": ["Le promesse mancate dei design system: Cash App confessa", "design system"],
+    "lY3dhHTJGWQ": ["Anarchia nel design system: niente regole, solo componenti", "anarchia"],
+    "JeJhPtsbIGA": ["Gli agenti IA traslocano nel design system: cosa cambia?", "agente"],
+    "YLo6g58vUm0": ["Benvenuti nei design system, lezione 1: è la tua prima volta?", "design system"],
+    "JyCmacSyDY4": ["Token, variabili e stili: chi fa cosa?", "variabile"],
+    "5BgKwkpJQdE": ["Design system o style guide: è una relazione complicata", "style guide"],
+    "hMSSg-pA9lk": ["6 tipi di design system: qual è il tuo tipo?", "design system"],
+    "6_t66Ef0Llk": ["Opinione scottante: i design system ormai sono tempo perso", "design system"],
+    "wtTstdiBuUk": ["Ma che #&%$ sono i design token? (linguaggio forte)", "design token"],
+    "ylDed18OVdY": ["Il team design system di Asana mette in mostra i suoi token", "design token"],
+    "5Zc3W4NpiA8": ["Chi approva il nuovo bottone? Svelato il processo di governance", "nuovo bottone"],
+    "1ONxxlJnvdM": ["Variabili di Figma: un'introduzione delicata per la prima volta", "variabile"],
+    "eWT394G04Os": ["Design token spiegati per 50 minuti, senza pause", "design token"],
+    "YYt5iW-d-LI": ["Governance del design system: chi comanda qui?", "governance"],
+    "_uva2dQPlV8": ["Il tuo primo design system in Figma (principiante, fai piano)", "componente"],
+    "gFTMitjgB3I": ["Design system: cos'è e come studiarlo senza piangere", "design system"],
+    "DtIeqTpfNz0": ["Cos'è un design system e come si fa?", "design system"],
+    "OlxR2076xvw": ["È un design system o solo un file Figma disordinato?", "file Figma"],
+    "N7qP_eBhXOg": ["Basi dei design token: finalmente color-500 ha un senso", "design token"],
+    "B3Dlt2ILFAY": ["Design system per startup: da zero al sistema, budget zero", "startup"],
+    "LYIKaIeDK9k": ["Design system nella vita reale: quello che conta davvero", "bottone"],
+    "6b4wrqy-0U4": ["Contribution system: tutti possono mettere le mani sul design system", "contributo"],
+    "C8rsg6CI2Ns": ["DesignOps spiegato: chi mette in riga i designer?", "DesignOps"],
+    "umhisUoWje8": ["Governance del design system nell'era dell'IA (diretta, 1h38)", "governance"],
+    "ziWPUntdvlo": ["Design system con l'IA: cosa è cambiato davvero?", "IA"]
+  });
+})(window.UX_LANGS.it);

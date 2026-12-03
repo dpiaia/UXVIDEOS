@@ -2,7 +2,7 @@
 
 "HUE HUE BR" - GUY, Brazilian (2017)
 
-A parody of a certain famous tube site, but with UX instead. The look is the joke; the content is real: 105 hand-picked UX videos from YouTube (talks, usability tests, design systems, laws of UX, dark patterns, AI and plenty of meetings that should have been an email), including Brazilian and Spanish-speaking channels like UXNOW, DesignTeam, Nina Talks, Detach!, UXTips and Espacio UX.
+A parody of a certain famous tube site, but with UX instead. The look is the joke; the content is real: 146 hand-picked UX videos from YouTube (talks, usability tests, design systems, laws of UX, dark patterns, AI and plenty of meetings that should have been an email), including Brazilian and Spanish-speaking channels like UXNOW, DesignTeam, Nina Talks, Detach!, UXTips, Espacio UX, Chief of Design, Design Circuit and Mergo, plus a big Design Systems section (EN & PT).
 
 **Safe for all ages.** The only explicit content here is wireframes without lorem ipsum.
 

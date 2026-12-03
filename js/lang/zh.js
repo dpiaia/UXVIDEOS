@@ -243,3 +243,50 @@ window.UX_LANGS.zh = {
     "cF7nT7rrbvo": ["阿根廷大师讲设计方法，连幻灯片都不用", "方法"]
   });
 })(window.UX_LANGS.zh);
+
+/* More UX in Portuguese + Design Systems */
+(function (L) {
+  Object.assign(L.titles, {
+    "1gBV5PmiQz4": ["巴西风味：10 条启发式原则带例子讲透", "启发式原则"],
+    "jvVRoPwG2AU": ["Jakob 的 10 条启发式（上）：事情开始变严肃了", "启发式原则"],
+    "HdktfUSqVzc": ["用户旅程图：从第一次点击到愤怒退出", "旅程图"],
+    "TPLKxzN_Tiw": ["UX 研究员一整天到底在忙什么？", "研究员"],
+    "9dXiSBFZlv0": ["和用户聊天：40 分钟真实对话不剪辑", "对话"],
+    "pMixVKUAPdw": ["曝光！伤害用户的黑暗模式大起底", "黑暗模式"],
+    "pjwkwlKchsU": ["3 分钟速通 WCAG 无障碍规范", "对比度"],
+    "rVeeqciBVeI": ["数字无障碍直播：一个用户都不能少", "替代文本"],
+    "54dK-90aOT8": ["UX 文案：未来不在于逗号", "逗号"],
+    "FGeysPI-OSM": ["我是怎么成为 UX 设计师的（转行血泪史）", "转行"],
+    "LoZzNktFP9U": ["定性 vs 定量：研究方法巅峰对决", "问卷"],
+    "6LJjHiMaMZE": ["想当 UX 设计师？从这里开始（不用报培训班）", "新手"],
+    "De8__snPgbA": ["UX 研究实战：全是干货，零理论", "访谈"],
+    "VzHemNLi-Gw": ["同理心地图：手把手教你感受客户的感受", "同理心地图"],
+    "vpETwq8FO7U": ["最基础的 UX/UI 术语终于讲明白了（43 分钟）", "行话"],
+    "MJTCfSFLUGE": ["没人真正遵守的设计系统最佳实践", "组件库"],
+    "BQXTt-NZ2Bs": ["设计系统的破碎承诺：Cash App 公开忏悔", "设计系统"],
+    "lY3dhHTJGWQ": ["设计系统无政府状态：没有规则，只有组件", "无政府状态"],
+    "JeJhPtsbIGA": ["AI 智能体入驻设计系统：到底变了什么？", "智能体"],
+    "YLo6g58vUm0": ["欢迎来到设计系统第一课：第一次来吗？", "设计系统"],
+    "JyCmacSyDY4": ["Token、变量和样式：到底谁管什么？", "变量"],
+    "5BgKwkpJQdE": ["设计系统 vs 风格指南：关系有点复杂", "风格指南"],
+    "hMSSg-pA9lk": ["6 种设计系统，你家的是哪一种？", "设计系统"],
+    "6_t66Ef0Llk": ["暴论：设计系统现在纯属浪费时间", "设计系统"],
+    "wtTstdiBuUk": ["设计 Token 到底是个什么 #&%$？（语言激烈）", "设计 Token"],
+    "ylDed18OVdY": ["Asana 设计系统团队晒出他们的 Token", "设计 Token"],
+    "5Zc3W4NpiA8": ["新按钮谁来批？治理流程大揭秘", "新按钮"],
+    "1ONxxlJnvdM": ["Figma 变量：温柔的初次入门", "变量"],
+    "eWT394G04Os": ["设计 Token 连讲 50 分钟不停歇", "设计 Token"],
+    "YYt5iW-d-LI": ["设计系统治理：这里到底谁说了算？", "治理"],
+    "_uva2dQPlV8": ["你的第一个 Figma 设计系统（新手请温柔）", "组件"],
+    "gFTMitjgB3I": ["设计系统是什么，以及如何不哭着学会它", "设计系统"],
+    "DtIeqTpfNz0": ["什么是设计系统？又该怎么做一个？", "设计系统"],
+    "OlxR2076xvw": ["这是设计系统，还是一个乱糟糟的 Figma 文件？", "Figma 文件"],
+    "N7qP_eBhXOg": ["设计 Token 入门：color-500 终于说得通了", "设计 Token"],
+    "B3Dlt2ILFAY": ["创业公司的设计系统：从零到有，预算为零", "创业公司"],
+    "LYIKaIeDK9k": ["现实中的设计系统：真正重要的是什么", "按钮"],
+    "6b4wrqy-0U4": ["贡献系统：人人都能动一动设计系统", "贡献"],
+    "C8rsg6CI2Ns": ["DesignOps 讲解：设计师们由谁来管？", "DesignOps"],
+    "umhisUoWje8": ["AI 时代的设计系统治理（直播，1 小时 38 分）", "治理"],
+    "ziWPUntdvlo": ["用 AI 做设计系统：到底改变了什么？", "AI"]
+  });
+})(window.UX_LANGS.zh);

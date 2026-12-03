@@ -241,3 +241,50 @@ window.UX_LANGS.pt = {
     "cF7nT7rrbvo": ["Mestre argentino dá aula sobre métodos de design, sem precisar de slides", "método"]
   });
 })(window.UX_LANGS.pt);
+
+/* More UX in Portuguese + Design Systems */
+(function (L) {
+  Object.assign(L.titles, {
+    "1gBV5PmiQz4": ["As 10 heurísticas explicadas com exemplos, do jeitinho brasileiro", "heurística"],
+    "jvVRoPwG2AU": ["As 10 heurísticas do Jakob, parte 1: agora a coisa ficou séria", "heurística"],
+    "HdktfUSqVzc": ["Mapa da jornada: do primeiro clique até o usuário largar tudo", "mapa da jornada"],
+    "TPLKxzN_Tiw": ["O que um UX researcher faz o dia inteiro? Flagramos", "pesquisador"],
+    "9dXiSBFZlv0": ["Conversando com usuários: 40 minutos de papo sem cortes", "conversa"],
+    "pMixVKUAPdw": ["Dark patterns expostos: os antipadrões que machucam o usuário", "dark pattern"],
+    "pjwkwlKchsU": ["WCAG em 3 minutos: rapidinha de acessibilidade", "contraste"],
+    "rVeeqciBVeI": ["Acessibilidade digital ao vivo: ninguém fica de fora", "texto alternativo"],
+    "54dK-90aOT8": ["UX writing: o futuro não é a vírgula", "vírgula"],
+    "FGeysPI-OSM": ["Como virei UX designer (transição de carreira de chorar)", "transição de carreira"],
+    "LoZzNktFP9U": ["Qualitativa x quantitativa: o duelo das pesquisas", "questionário"],
+    "6LJjHiMaMZE": ["Quer ser UX designer? Comece por aqui (sem bootcamp)", "iniciante"],
+    "De8__snPgbA": ["UX research na prática: mão na massa, zero teoria", "entrevista"],
+    "VzHemNLi-Gw": ["Mapa da empatia: sinta o que o cliente sente, passo a passo", "mapa da empatia"],
+    "vpETwq8FO7U": ["Os termos mais básicos de UX/UI, finalmente explicados (43 min)", "jargão"],
+    "MJTCfSFLUGE": ["Boas práticas de design system que ninguém segue de verdade", "biblioteca de componentes"],
+    "BQXTt-NZ2Bs": ["As promessas quebradas do design system: o Cash App confessa", "design system"],
+    "lY3dhHTJGWQ": ["Anarquia no design system: sem regras, só componentes", "anarquia"],
+    "JeJhPtsbIGA": ["Agentes de IA se mudam para o design system: o que muda?", "agente"],
+    "YLo6g58vUm0": ["Bem-vindo ao design system, aula 1: primeira vez?", "design system"],
+    "JyCmacSyDY4": ["Tokens, variáveis e estilos: quem faz o quê?", "variável"],
+    "5BgKwkpJQdE": ["Design system ou guia de estilo? É complicado", "guia de estilo"],
+    "hMSSg-pA9lk": ["6 tipos de design system: qual é o seu?", "design system"],
+    "6_t66Ef0Llk": ["Polêmica: design system virou perda de tempo", "design system"],
+    "wtTstdiBuUk": ["Que p#&%$ são design tokens? (linguagem forte)", "design token"],
+    "ylDed18OVdY": ["Time de design system da Asana exibe seus tokens", "design token"],
+    "5Zc3W4NpiA8": ["Quem aprova o botão novo? O processo de governança revelado", "botão novo"],
+    "1ONxxlJnvdM": ["Variáveis no Figma: uma primeira vez com carinho", "variável"],
+    "eWT394G04Os": ["Design tokens explicados por 50 minutos sem parar", "design token"],
+    "YYt5iW-d-LI": ["Governança de design system: quem manda aqui?", "governança"],
+    "_uva2dQPlV8": ["Seu primeiro design system no Figma (iniciante, vai com calma)", "componente"],
+    "gFTMitjgB3I": ["Design system: o que é e como estudar sem chorar", "design system"],
+    "DtIeqTpfNz0": ["O que é design system e como se faz um?", "design system"],
+    "OlxR2076xvw": ["É design system ou só um arquivo do Figma bagunçado?", "arquivo do Figma"],
+    "N7qP_eBhXOg": ["O básico de design tokens: o color-500 finalmente faz sentido", "design token"],
+    "B3Dlt2ILFAY": ["Design system para startup: do zero ao sistema, orçamento zero", "startup"],
+    "LYIKaIeDK9k": ["Design system na vida real: o que importa de verdade", "botão"],
+    "6b4wrqy-0U4": ["Sistemas de contribuição: todo mundo pode mexer no design system", "contribuição"],
+    "C8rsg6CI2Ns": ["DesignOps explicado: quem organiza os designers?", "DesignOps"],
+    "umhisUoWje8": ["Governança de design system na era da IA (ao vivo, 1h38)", "governança"],
+    "ziWPUntdvlo": ["Design system com IA: o que mudou de verdade?", "IA"]
+  });
+})(window.UX_LANGS.pt);
